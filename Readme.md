@@ -7,5 +7,5 @@ Następnie:
 1. Uruchomić mcp_server:
    python -m uvicorn api:app --host 0.0.0.0 --port 8000
 2. Uruchomić aplikację flutter w Android Studio:
-   flutter pub get
-   flutter run
+   - flutter pub get
+   - flutter run
